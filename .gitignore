@@ -1,0 +1,16 @@
+# Ignore the massive AI models (We download these via setup_models.py)
+models/
+*.bin
+*.pt
+*.safetensors
+
+# Ignore the virtual environment
+venv/
+__pycache__/
+venv_sys/
+
+# Ignore macOS junk
+.DS_Store
+
+# Ignore recorded audio tests
+*.wav
